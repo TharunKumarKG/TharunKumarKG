@@ -1,5 +1,4 @@
 ## Hi there 👋
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,2&height=220&section=header&text=THARUN%20KUMAR&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20DSA%20Learner%20%7C%20Cybersecurity%20Enthusiast&descSize=18&descAlignY=60" width="100%" />
 
 <p align="center">
@@ -16,7 +15,7 @@
   <img width="300" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif" />
 </p>
 
-## <code>> whoami</code>
+## <code>> Who Am I ?</code>
 
 - 🔭 Here's my <a href="">portfolio</a>
 - 🌱 I'm currently learning **DSA** and integrating **AI** into my workflow
@@ -24,44 +23,28 @@
 - 💪 Solving <a href="https://leetcode.com/Tharun_Kumar_G">LeetCode</a> problems daily
 
 <p>
-  <a href="https://www.linkedin.com/in/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/"><img width="48" height="48" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/></a>
   <a href="https://www.instagram.com/"><img src="https://img.shields.io/badge/instagram-d62976?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 ## <code>> skills</code>
 
 ### I code in
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/python.png" /> <img height="50" width="50" src="https://img.icons8.com/color/48/000000/c-programming.png" /> 
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/python.png" /> <img width="48" height="48" src="https://img.icons8.com/fluency/48/c-programming.png" alt="c-programming"/>
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" />
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/html-5.png" />
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/css3.png" />
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/bootstrap.png" />
+<img width="48" height="48" src="https://img.icons8.com/fluency/48/bootstrap.png" alt="bootstrap"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/tailwind_css.png" alt="tailwind_css"/>
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/javascript.png"/> 
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/react-native.png"/>
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/mysql-logo.png"/>
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/mongodb.png"/>
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/nodejs.png"/>
-<img height="50" width="50" src="https://img.icons8.com/fluent/48/000000/arduino.png"/>
+<img width="48" height="48" src="https://img.icons8.com/fluency/48/node-js.png" alt="node-js"/><img height="50" width="50" src="https://img.icons8.com/fluent/48/000000/arduino.png"/>
 
 
 ### IDE and Tools I Use
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/><img height="50" width="50" src="https://img.icons8.com/color/50/000000/git.png"/> 
-<img height="50" width="50" src="https://img.icons8.com/color/50/000000/github.png"/> 
-<img height="50" width="50" src="https://img.icons8.com/doodle/48/000000/adobe-photoshop.png"/>
-
-### 💻 Workspace Spec
-<img height="30" src="https://img.shields.io/badge/NVIDIA-RTX_5060-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/> 
-<img height="30" src="https://img.shields.io/badge/AMD-Ryzen_7-ED1C24?style=for-the-badge&logo=amd&logoColor=white"/>
-
-## <code>> education</code>
-
-
-```text
-College Name     : Jeppiaar Institute of Technology
-Degree           : Bachelor Of Technolgy - Information Technology
-Graduation Year  : 2029
-CGPA             : 9.745
-```
+<img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-linux-a-family-of-open-source-unix-like-operating-systems-based-on-the-linux-kernel-logo-color-tal-revivo.png" alt="external-linux-a-family-of-open-source-unix-like-operating-systems-based-on-the-linux-kernel-logo-color-tal-revivo"/><img width="48" height="48" src="https://img.icons8.com/color/48/microsoft.png" alt="microsoft"/><img width="48" height="50" src="https://img.icons8.com/color/48/visual-studio--v2.png" alt="visual-studio--v2"/><img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/><img height="50" width="50" src="https://img.icons8.com/color/50/000000/git.png"/> 
+<img width="48" height="48" src="https://img.icons8.com/fluency/48/github.png" alt="github"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/canva.png" alt="canva"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/adobe-photoshop.png" alt="adobe-photoshop"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/claude-ai.png" alt="claude-ai"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/chatgpt--v1.png" alt="chatgpt--v1"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/blender-3d.png" alt="blender-3d"/>
 
 ## <code>> github engineering activity</code>
 
@@ -85,13 +68,22 @@ CGPA             : 9.745
   </a>
 </p>
 
+## <code>> education</code>
+```text
+College Name     : Jeppiaar Institute of Technology
+Degree           : Bachelor Of Technolgy - Information Technology
+Graduation Year  : 2029
+CGPA             : 9.745
+```
+
+
 
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/TharunKumarKG"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=00D1FF" /></a>
-  <a href="mailto:tharun8637@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/"><img width="48" height="48" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/></a>
+  <a href="https://github.com/TharunKumarKG"><img width="48" height="48" src="https://img.icons8.com/fluency/48/github.png" alt="github"/></a>
+  <a href="mailto:tharun8637@gmail.com"><img width="48" height="48" src="https://img.icons8.com/fluency/48/gmail-new.png" alt="gmail-new"/></a>
 </p>
 <br />
 
