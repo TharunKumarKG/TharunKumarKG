@@ -1,5 +1,5 @@
 ## Hi there 👋
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,2&height=220&section=header&text=THARUN%20KUMAR&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20DSA%20Learner%20%7C%20Cybersecurity%20Enthusiast&descSize=18&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,2&height=220&section=header&text=Tharun%20Kumar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20DSA%20Learner%20%7C%20Cybersecurity%20Enthusiast&descSize=18&descAlignY=60" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00D1FF&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems;Front+End+%2B+Back+End+%3D+Full+Stack;Solving+LeetCode+Every+Day;Turning+Ideas+Into+Reality" alt="Typing intro" />
@@ -20,41 +20,41 @@
 - 🔭 Here's my <a href="">portfolio</a>
 - 🌱 I'm currently learning **DSA** and integrating **AI** into my workflow
 - 🎓 Engineering at Jeppiaar Institute of Technology
-- 💪 Solving <a href="https://leetcode.com/Tharun_Kumar_G">LeetCode</a> problems daily
+- 💪 Solving LeetCode problems daily
 
-<p>
-  <a href="https://www.linkedin.com/in/"><img width="48" height="48" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/></a>
-  <a href="https://www.instagram.com/"><img src="https://img.shields.io/badge/instagram-d62976?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<p align = "center">
+    <a href="https://leetcode.com/Tharun_Kumar_G"><img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo.png" alt="external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo"/></a>
+  <a href="https://"><img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-codeforces-programming-competitions-and-contests-programming-community-logo-color-tal-revivo.png" alt="external-codeforces-programming-competitions-and-contests-programming-community-logo-color-tal-revivo"/></a>
+  <a href="https://"><img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-hackerrank-is-a-technology-company-that-focuses-on-competitive-programming-logo-color-tal-revivo.png" alt="external-hackerrank-is-a-technology-company-that-focuses-on-competitive-programming-logo-color-tal-revivo"/></a>
+  <a href="https://www.linkedin.com/in/tharun-kumar-02bb57378"><img width="48" height="48" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/></a>
+  <a href="https://www.instagram.com/"><img width="48" height="48" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="instagram-new"/></a>
 </p>
 
 ## <code>> skills</code>
 
 ### I code in
+<p align = "center" > 
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/python.png" /> <img width="48" height="48" src="https://img.icons8.com/fluency/48/c-programming.png" alt="c-programming"/>
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" />
+<img height="50" width="50" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" /><img width="48" height="48" src="https://img.icons8.com/color/48/c-plus-plus-logo.png" alt="c-plus-plus-logo"/>
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/html-5.png" />
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/css3.png" />
 <img width="48" height="48" src="https://img.icons8.com/fluency/48/bootstrap.png" alt="bootstrap"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/tailwind_css.png" alt="tailwind_css"/>
+  <img width="48" height="48" src="https://img.icons8.com/fluency/48/vite.png" alt="vite"/>
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/javascript.png"/> 
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/react-native.png"/>
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/mysql-logo.png"/>
+<img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/48/external-postgre-sql-a-free-and-open-source-relational-database-management-system-logo-shadow-tal-revivo.png" alt="external-postgre-sql-a-free-and-open-source-relational-database-management-system-logo-shadow-tal-revivo"/><img height="50" width="50" src="https://img.icons8.com/color/48/000000/mysql-logo.png"/>
+  <img width="48" height="48" src="https://img.icons8.com/color/48/redis--v2.png" alt="redis--v2"/>
 <img height="50" width="50" src="https://img.icons8.com/color/48/000000/mongodb.png"/>
 <img width="48" height="48" src="https://img.icons8.com/fluency/48/node-js.png" alt="node-js"/><img height="50" width="50" src="https://img.icons8.com/fluent/48/000000/arduino.png"/>
-
+</p>
 
 ### IDE and Tools I Use
-<img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-linux-a-family-of-open-source-unix-like-operating-systems-based-on-the-linux-kernel-logo-color-tal-revivo.png" alt="external-linux-a-family-of-open-source-unix-like-operating-systems-based-on-the-linux-kernel-logo-color-tal-revivo"/><img width="48" height="48" src="https://img.icons8.com/color/48/microsoft.png" alt="microsoft"/><img width="48" height="50" src="https://img.icons8.com/color/48/visual-studio--v2.png" alt="visual-studio--v2"/><img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/><img height="50" width="50" src="https://img.icons8.com/color/50/000000/git.png"/> 
-<img width="48" height="48" src="https://img.icons8.com/fluency/48/github.png" alt="github"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/canva.png" alt="canva"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/adobe-photoshop.png" alt="adobe-photoshop"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/claude-ai.png" alt="claude-ai"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/chatgpt--v1.png" alt="chatgpt--v1"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/blender-3d.png" alt="blender-3d"/>
+<p align = "center" >
+<img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-linux-a-family-of-open-source-unix-like-operating-systems-based-on-the-linux-kernel-logo-color-tal-revivo.png" alt="external-linux-a-family-of-open-source-unix-like-operating-systems-based-on-the-linux-kernel-logo-color-tal-revivo"/><img width="48" height="48" src="https://img.icons8.com/color/48/microsoft.png" alt="microsoft"/><img width="50" height="50" src="https://img.icons8.com/fluency/50/microsoft-office-2019.png" alt="microsoft-office-2019"/><img width="48" height="50" src="https://img.icons8.com/color/48/visual-studio--v2.png" alt="visual-studio--v2"/><img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/><img height="50" width="50" src="https://img.icons8.com/color/50/000000/git.png"/> 
+<img width="48" height="48" src="https://img.icons8.com/fluency/48/github.png" alt="github"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/canva.png" alt="canva"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/adobe-photoshop.png" alt="adobe-photoshop"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/claude-ai.png" alt="claude-ai"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/chatgpt--v1.png" alt="chatgpt--v1"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/blender-3d.png" alt="blender-3d"/><img width="48" height="48" src="https://img.icons8.com/color/48/google-logo.png" alt="google-logo"/>
+</p>
 
 ## <code>> github engineering activity</code>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TharunKumarKG&show_icons=true&rank_icon=github&theme=github_dark&hide_border=true&bg_color=0d1117&custom_title=Tharun%20Kumar%27s%20GitHub%20Stats" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/TharunKumarKG/TharunKumarKG/main/languages.svg" alt="Languages I Use" />
-</p>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=TharunKumarKG&show_icons=true&theme=tokyonight&hide_border=true" /></p>
@@ -65,23 +65,23 @@
 <p align="center">
   <a href="https://leetcode.com/Tharun_Kumar_G">
     <img src="https://leetcard.jacoblin.cool/Tharun_Kumar_G?ext=contest&theme=dark" />
-  </a>
+  </a>  
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TharunKumarKG/TharunKumarKG/main/languages.svg" alt="Languages I Use" />
 </p>
 
 ## <code>> education</code>
-```text
-College Name     : Jeppiaar Institute of Technology
-Degree           : Bachelor Of Technolgy - Information Technology
-Graduation Year  : 2029
-CGPA             : 9.745
-```
-
-
+- College Name     : Jeppiaar Institute of Technology
+- Degree           : Bachelor Of Technolgy In Information Technology
+- Graduation Year  : 2025 - 2029
+- CGPA             : 9.745 / 10
 
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/"><img width="48" height="48" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/></a>
+  <a href="https://www.linkedin.com/in/tharun-kumar-02bb57378"><img width="48" height="48" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/></a>
   <a href="https://github.com/TharunKumarKG"><img width="48" height="48" src="https://img.icons8.com/fluency/48/github.png" alt="github"/></a>
   <a href="mailto:tharun8637@gmail.com"><img width="48" height="48" src="https://img.icons8.com/fluency/48/gmail-new.png" alt="gmail-new"/></a>
 </p>
