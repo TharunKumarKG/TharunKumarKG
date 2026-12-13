@@ -85,11 +85,6 @@ CGPA             : 9.745
   </a>
 </p>
 
-## <code>> contributions</code>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/TharunKumarKG/TharunKumarKG/output/github-snake-dark.svg" alt="Snake animation" />
-</p>
 
 ## 🤝 Connect With Me
 
