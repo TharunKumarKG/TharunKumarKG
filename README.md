@@ -15,7 +15,7 @@
   <img width="300" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif" />
 </p>
 
-## <code>> Who Am I ?</code>
+## <code> Who Am I ?</code>
 
 - 🔭 Here's my <a href="">portfolio</a>
 - 🌱 I'm currently learning **DSA** and integrating **AI** into my workflow
@@ -30,7 +30,7 @@
   <a href="https://www.instagram.com/"><img width="48" height="48" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="instagram-new"/></a>
 </p>
 
-## <code>> skills</code>
+## <code> skills</code>
 
 ### I code in
 <p align = "center" > 
@@ -54,7 +54,7 @@
 <img width="48" height="48" src="https://img.icons8.com/fluency/48/github.png" alt="github"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/canva.png" alt="canva"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/adobe-photoshop.png" alt="adobe-photoshop"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/claude-ai.png" alt="claude-ai"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/chatgpt--v1.png" alt="chatgpt--v1"/><img width="48" height="48" src="https://img.icons8.com/fluency/48/blender-3d.png" alt="blender-3d"/><img width="48" height="48" src="https://img.icons8.com/color/48/google-logo.png" alt="google-logo"/>
 </p>
 
-## <code>> github engineering activity</code>
+## <code> github engineering activity</code>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=TharunKumarKG&show_icons=true&theme=tokyonight&hide_border=true" /></p>
@@ -72,7 +72,7 @@
   <img src="https://raw.githubusercontent.com/TharunKumarKG/TharunKumarKG/main/languages.svg" alt="Languages I Use" />
 </p>
 
-## <code>> education</code>
+## <code> Education</code>
 - College Name     : Jeppiaar Institute of Technology
 - Degree           : Bachelor Of Technolgy In Information Technology
 - Graduation Year  : 2025 - 2029
