@@ -61,7 +61,6 @@
   <img width="48" height="48" src="https://img.icons8.com/color/48/redis--v2.png" alt="redis--v2"/>
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/mongodb.png"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/node-js.png" alt="node-js"/>
-  <img height="50" width="50" src="https://img.icons8.com/fluent/48/000000/arduino.png"/>
 </p>
 
 ### IDE and Tools I Use
@@ -79,6 +78,7 @@
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/chatgpt--v1.png" alt="chatgpt--v1"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/blender-3d.png" alt="blender-3d"/>
   <img width="48" height="48" src="https://img.icons8.com/color/48/google-logo.png" alt="google-logo"/>
+    <img height="48" width="48" src="https://img.icons8.com/fluent/48/000000/arduino.png"/>
 </p>
 
 ## <code> github engineering activity</code>
