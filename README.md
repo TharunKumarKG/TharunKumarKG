@@ -1,5 +1,5 @@
 ## Hi there 👋
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,2&height=220&section=header&text=Tharun%20Kumar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20DSA%20Learner%20%7C%20Cybersecurity%20Enthusiast&descSize=18&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,2&height=220&section=header&text=Tharun%20Kumar&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20System%20Design%20Learner%20%7C%20Cybersecurity%20Enthusiast&descSize=18&descAlignY=60" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00D1FF&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems;Front+End+%2B+Back+End+%3D+Full+Stack;Solving+LeetCode+Every+Day;Turning+Ideas+Into+Reality" alt="Typing intro" />
