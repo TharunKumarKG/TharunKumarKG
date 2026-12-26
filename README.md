@@ -20,7 +20,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FFCC&center=true&vCenter=true&width=600&lines=Hi+I'm+Tharun+Kumar;Aspiring+Software+Developer;System+Architecture+Designer;Cybersecurity+Enthusiast" />
 </p>
 
-- 🌱 I'm currently learning **DSA** and integrating **AI** into my workflow
+- 🌱 I'm currently learning **System Design** and integrating **AI** into my workflow
 - 🎓 Bechelor Of Technology  In  Information Technology  at Jeppiaar Institute of Technology
 - Passionate about delivering innovative solutions and advancing technical proficiency
 - 💪 Solving problems daily in  Leetcode , Hackerrank & Codeforce
