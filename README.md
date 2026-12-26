@@ -16,6 +16,9 @@
 </p>
 
 ## <code> Who Am I ?</code>
+<p>        
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FFCC&center=true&vCenter=true&width=600&lines=Hi+I'm+Tharun+Kumar;Aspiring+Software+Developer;System+Architecture+Designer;Cybersecurity+Enthusiast" />
+</p>
 
 - 🌱 I'm currently learning **DSA** and integrating **AI** into my workflow
 - 🎓 Bechelor Of Technology  In  Information Technology  at Jeppiaar Institute of Technology
@@ -32,13 +35,9 @@
     <img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-codeforces-programming-competitions-and-contests-programming-community-logo-color-tal-revivo.png" alt="external-codeforces-programming-competitions-and-contests-programming-community-logo-color-tal-revivo"/>
   </a>
   <a href="https://">
-    <img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-hackerrank-is-a-technology-company-that-focuses-on-competitive-programming-logo-color-tal-revivo.png" alt="external-hackerrank-is-a-technology-company-that-focuses-on-competitive-programming-logo-color-tal-revivo"/></a>
-  <a href="https://www.linkedin.com/in/tharun-kumar-02bb57378">
-    <img width="48" height="48" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/>
+    <img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-hackerrank-is-a-technology-company-that-focuses-on-competitive-programming-logo-color-tal-revivo.png" alt="external-hackerrank-is-a-technology-company-that-focuses-on-competitive-programming-logo-color-tal-revivo"/>
   </a>
-  <a href="https://www.instagram.com/">
-    <img width="48" height="48" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="instagram-new"/>
-  </a>
+
 </p>
 
 ## <code> skills</code>
@@ -48,44 +47,42 @@
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/python.png" />
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/c-programming.png" alt="c-programming"/>
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" />
+  <img width="48" height="48" src="https://img.icons8.com/color/48/c-sharp-logo-2.png" alt="c-sharp-logo-2"/>
   <img width="48" height="48" src="https://img.icons8.com/color/48/c-plus-plus-logo.png" alt="c-plus-plus-logo"/>
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/html-5.png" />
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/css3.png" />
-  <img width="48" height="48" src="https://img.icons8.com/fluency/48/bootstrap.png" alt="bootstrap"/>
+    <img height="48" width="48" src="https://img.icons8.com/color/48/000000/javascript.png"/>
+    <img height="48" width="48" src="https://img.icons8.com/color/48/000000/react-native.png"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/tailwind_css.png" alt="tailwind_css"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/vite.png" alt="vite"/>
-  <img height="48" width="48" src="https://img.icons8.com/color/48/000000/javascript.png"/>
-  <img height="48" width="48" src="https://img.icons8.com/color/48/000000/react-native.png"/>
+    <img width="48" height="48" src="https://img.icons8.com/fluency/48/node-js.png" alt="node-js"/>
   <img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/48/external-postgre-sql-a-free-and-open-source-relational-database-management-system-logo-shadow-tal-revivo.png" alt="external-postgre-sql-a-free-and-open-source-relational-database-management-system-logo-shadow-tal-revivo"/>
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/mysql-logo.png"/>
+    <img height="48" width="48" src="https://img.icons8.com/color/48/000000/mongodb.png"/>
   <img width="48" height="48" src="https://img.icons8.com/color/48/redis--v2.png" alt="redis--v2"/>
-  <img height="48" width="48" src="https://img.icons8.com/color/48/000000/mongodb.png"/>
-  <img width="48" height="48" src="https://img.icons8.com/fluency/48/node-js.png" alt="node-js"/>
 </p>
 
 ### IDE and Tools I Use
 <p align = "center" >
   <img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-linux-a-family-of-open-source-unix-like-operating-systems-based-on-the-linux-kernel-logo-color-tal-revivo.png" alt="external-linux-a-family-of-open-source-unix-like-operating-systems-based-on-the-linux-kernel-logo-color-tal-revivo"/>
+    <img width="48" height="48" src="https://img.icons8.com/color/48/google-logo.png" alt="google-logo"/>
   <img width="48" height="48" src="https://img.icons8.com/color/48/microsoft.png" alt="microsoft"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/50/microsoft-office-2019.png" alt="microsoft-office-2019"/>
   <img width="48" height="48" src="https://img.icons8.com/color/48/visual-studio--v2.png" alt="visual-studio--v2"/>
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/>
+  <img height="48" width="48" src="https://img.icons8.com/fluent/48/000000/arduino.png"/>
+    <img width="48" height="48" src="https://img.icons8.com/fluency/48/claude-ai.png" alt="claude-ai"/>
+  <img width="48" height="48" src="https://img.icons8.com/fluency/48/chatgpt--v1.png" alt="chatgpt--v1"/>
   <img height="48" width="48" src="https://img.icons8.com/color/50/000000/git.png"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/github.png" alt="github"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/canva.png" alt="canva"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/adobe-photoshop.png" alt="adobe-photoshop"/>
-  <img width="48" height="48" src="https://img.icons8.com/fluency/48/claude-ai.png" alt="claude-ai"/>
-  <img width="48" height="48" src="https://img.icons8.com/fluency/48/chatgpt--v1.png" alt="chatgpt--v1"/>
-  <img width="48" height="48" src="https://img.icons8.com/fluency/48/blender-3d.png" alt="blender-3d"/>
-  <img width="48" height="48" src="https://img.icons8.com/color/48/google-logo.png" alt="google-logo"/>
-    <img height="48" width="48" src="https://img.icons8.com/fluent/48/000000/arduino.png"/>
+    <img width="48" height="48" src="https://img.icons8.com/fluency/48/blender-3d.png" alt="blender-3d"/>
+
 </p>
 
 ## <code> github engineering activity</code>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TharunKumarKG&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com?user=TharunKumarKG&theme=tokyonight&hide_border=true" />
 </p>
@@ -110,8 +107,12 @@
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tharun-kumar-02bb57378">
-    <img width="48" height="48" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/></a>
+    <a href="https://www.linkedin.com/in/tharun-kumar-02bb57378">
+    <img width="48" height="48" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/>
+  </a>
+  <a href="https://www.instagram.com/](https://www.instagram.com/tharunkumar08082008?bqrl=MXV0N3IyYXIxNDFlMw==">
+    <img width="48" height="48" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="instagram-new"/>
+  </a>
   <a href="https://github.com/TharunKumarKG">
     <img width="48" height="48" src="https://img.icons8.com/fluency/48/github.png" alt="github"/>
   </a>
