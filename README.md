@@ -25,7 +25,7 @@
 - Passionate about delivering innovative solutions and advancing technical proficiency
 - 💪 Solving problems daily in  Leetcode , Hackerrank & Codeforce
 - seeking Software Development Engineering  or  Cybersecurity Engineering internships.
-- 🔭 Here's my <a href="">portfolio</a>
+- 🔭 Here's my <a href="https://my-terminal-navy.vercel.app/">portfolio</a>
 
 <p align = "center">
     <a href="https://leetcode.com/Tharun_Kumar_G">
