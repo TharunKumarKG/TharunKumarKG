@@ -15,7 +15,7 @@
 
   <g font-size="14" fill="#c9d1d9">
     <circle cx="26"  cy="95"  r="6" fill="#3572A5"/><text x="40"  y="100">Java 35%</text>
-    <circle cx="26"  cy="123" r="6" fill="#b07219"/><text x="40"  y="128">Python 20%</text>
+    <circle cx="26"  cy="123" r="6" fill="#b07219"/><text x="40"  y="128">Python 25%</text>
     <circle cx="26"  cy="151" r="6" fill="#f1e05a"/><text x="40"  y="156">C/C++ 15%</text>
     <circle cx="26"  cy="179" r="6" fill="#e34c26"/><text x="40"  y="184">SQL 12%</text>
     <circle cx="256" cy="95"  r="6" fill="#563d7c"/><text x="270" y="100">Java Script 8%</text>
