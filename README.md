@@ -47,19 +47,18 @@
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/python.png" />
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/c-programming.png" alt="c-programming"/>
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" />
-  <img width="48" height="48" src="https://img.icons8.com/color/48/c-sharp-logo-2.png" alt="c-sharp-logo-2"/>
   <img width="48" height="48" src="https://img.icons8.com/color/48/c-plus-plus-logo.png" alt="c-plus-plus-logo"/>
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/html-5.png" />
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/css3.png" />
     <img height="48" width="48" src="https://img.icons8.com/color/48/000000/javascript.png"/>
     <img height="48" width="48" src="https://img.icons8.com/color/48/000000/react-native.png"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/tailwind_css.png" alt="tailwind_css"/>
+  <img width="48" height="48" src="https://img.icons8.com/color-glass/48/bootstrap.png" alt="bootstrap"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/vite.png" alt="vite"/>
-    <img width="48" height="48" src="https://img.icons8.com/fluency/48/node-js.png" alt="node-js"/>
+    <img width="48" height="48" src="https://img.icons8.com/color/48/nodejs.png" alt="nodejs"/>
   <img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/48/external-postgre-sql-a-free-and-open-source-relational-database-management-system-logo-shadow-tal-revivo.png" alt="external-postgre-sql-a-free-and-open-source-relational-database-management-system-logo-shadow-tal-revivo"/>
   <img height="48" width="48" src="https://img.icons8.com/color/48/000000/mysql-logo.png"/>
-    <img height="48" width="48" src="https://img.icons8.com/color/48/000000/mongodb.png"/>
-  <img width="48" height="48" src="https://img.icons8.com/color/48/redis--v2.png" alt="redis--v2"/>
+    <img height="48" width="48" src="https://img.icons8.com/color/48/000000/mongo-db.png"/>
 </p>
 
 ### IDE and Tools I Use
@@ -76,7 +75,6 @@
   <img height="48" width="48" src="https://img.icons8.com/color/50/000000/git.png"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/github.png" alt="github"/>
   <img width="48" height="48" src="https://img.icons8.com/fluency/48/canva.png" alt="canva"/>
-  <img width="48" height="48" src="https://img.icons8.com/fluency/48/adobe-photoshop.png" alt="adobe-photoshop"/>
     <img width="48" height="48" src="https://img.icons8.com/fluency/48/blender-3d.png" alt="blender-3d"/>
 
 </p>
