@@ -21,7 +21,7 @@
 </p>
 
 - 🌱 I'm currently learning **System Design** and integrating **AI** into my workflow
-- 🎓 Bechelor Of Technology  In  Information Technology  at Jeppiaar Institute of Technology
+- 🎓 Bachelor Of Technology  In  Information Technology  at Jeppiaar Institute of Technology
 - Passionate about delivering innovative solutions and advancing technical proficiency
 - 💪 Solving problems daily in  Leetcode , Hackerrank & Codeforce
 - seeking Software Development Engineering  or  Cybersecurity Engineering internships.
