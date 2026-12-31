@@ -100,7 +100,7 @@
 - College Name     : Jeppiaar Institute of Technology
 - Degree           : Bachelor Of Technolgy In Information Technology
 - Graduation Year  : 2025 - 2029
-- CGPA             : 9.745 / 10
+- CGPA             : 9.645 / 10
 
 ## 🤝 Connect With Me
 
